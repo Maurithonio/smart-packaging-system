@@ -1,0 +1,59 @@
+header{
+	background-color:#448595;
+	padding: 20px 10px;
+	text-align: center;
+	border-radius: 20px;
+}
+.choix {
+    text-decoration: none;
+    color: #2c3e50;
+    text-align: center;
+    display: inline-block;
+    padding: 15px;
+    border: 2px solid #3498db;
+    border-radius: 10px;
+    margin: 5px;
+    max-width: 45%;
+    font-weight: bold;
+}
+.container{
+	background-color:#D5D5D8;
+	border-radius: 20px;
+	padding: 30px;
+	margin: 20px;
+	box-shadow: 5px 5px #BBBDDA;
+}
+body{
+	background-image: url('ISPM.png');
+}
+
+.alerte {
+    background-color: #fce4ec;
+    color: #c62828;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #ffcdd2;
+    font-size: 0.85em;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    text-align: left;
+}
+
+.icone {
+    flex-shrink: 0;
+}
+.seuils {
+    background-color: #e3f2fd;
+    border-left: 6px solid #2196f3;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: left;
+    margin: 20px 0;
+}
+
+.pH-container {
+    text-align: center;
+    margin: 20px 0;
+}
